@@ -1,0 +1,60 @@
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Florence</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="icon" href="favicon.png" />
+  </head>
+  <body>
+    <header>
+      <nav id="nav">
+        <a href="index.html" class="title">Home</a>
+        <ul id="ulnav">
+          <li><a href="portland.html">Portland</a></li>
+          <li><a href="florence.html">Florence</a></li>
+          <li><a href="salem.html">Salem</a></li>
+          <li><a href="form.html">Form</a></li>
+        </ul>
+      </nav>
+    </header>
+    <main>
+      <form>
+        <div>
+          <label for="firstName">First Name:</label><br />
+          <input type="text" id="firstName" name="firstName" required />
+        </div>
+
+        <div>
+          <label for="lastName">Last Name:</label><br />
+          <input type="text" id="lastName" name="lastName" required />
+        </div>
+
+        <div>
+          <label for="email">Email Address:</label><br />
+          <input type="email" id="email" name="email" required />
+        </div>
+
+        <div>
+          <label for="confirmEmail">Confirm Email Address:</label><br />
+          <input type="email" id="confirmEmail" name="confirmEmail" required />
+        </div>
+
+        <div>
+          <label for="question">Ask a Question:</label><br />
+          <textarea
+            id="question"
+            name="question"
+            rows="5"
+            cols="33"
+          ></textarea>
+        </div>
+
+        <div>
+          <button type="submit">Submit</button>
+        </div>
+      </form>
+    </main>
+    <script src="script.js"></script>
+  </body>
+</html>
