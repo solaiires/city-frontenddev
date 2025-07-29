@@ -18,7 +18,7 @@ body {
 
 /* consistent header and nav */
 header {
-  background-color: #ddd;
+  background-color: #ffffff;
   padding: 20px;
   display: flex;
   justify-content: space-between;
@@ -32,6 +32,12 @@ header {
   width: 100%;
 }
 
+#nav a {
+  text-decoration: none;
+  color: black;
+  font-weight: bold;
+}
+
 #ulnav {
   list-style: none;
   display: flex;
@@ -42,12 +48,12 @@ header {
   text-decoration: none;
   color: black;
   font-weight: bold;
+  transition: 0.2s ease-in;
 }
 
 /* hover usage */
 #ulnav li a:hover {
-  color: #0077cc;
-  text-decoration: underline;
+  color: #1aa02e;
 }
 
 .hero {
@@ -87,7 +93,7 @@ header {
 
 /* main stuff */
 .maincontent {
-  background-color: #ddd;
+  background-color: #c3d1c1;
   padding: 30px;
   position: relative; /* relative positioning usage */
   text-align: center;
@@ -105,6 +111,18 @@ header {
   height: 240px;
   background: #bbb;
   margin-bottom: 10px;
+}
+
+.maincontent a {
+  text-decoration: none;
+  color: black;
+  font-weight: bold;
+}
+
+.maincontent a:hover {
+  text-decoration: none;
+  color: #1aa02e;
+  font-weight: bold;
 }
 
 /* end section */
